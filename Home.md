@@ -23,7 +23,7 @@ Estos documentos se encuentran detallados en la Wiki del proyecto para un acceso
 ---
 
 ## Planeación  
-Utilizamos Jira para administrar el proyecto, y en este [enlace](https://tec-team-yk7a127r.atlassian.net/jira/software/projects/SOFT/boards/1/backlog) puedes ver las historias de usuario que vamos a realizar, organizadas en los sprints correspondientes.
+Utilizamos Jira para administrar el proyecto, y en este [enlace](https://tec-team-yk7a127r.atlassian.net/jira/software/projects/SOFT/boards/1/timeline) puedes ver las historias de usuario que vamos a realizar, organizadas en los sprints correspondientes.
 
 ---
 
