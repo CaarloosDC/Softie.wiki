@@ -57,29 +57,6 @@ Diagrama de Componentes
 
 ---
 
-## Prueba Técnica de AI
-
-Hemos realizado una prueba técnica inicial con **LLaMA**, que se encuentra en el directorio del proyecto: [Prueba Técnica de AI](https://github.com/CaarloosDC/Softie/blob/main/llama%20API/llama-test.ipynb). Esta prueba valida la integración básica con el modelo LLaMA y su potencial para realizar tareas avanzadas.
-
----
-
-## Aplicación de AI en la Solución
-
-El uso de inteligencia artificial en **NEOSYNC** será clave para mejorar la experiencia del usuario. Implementaremos AI de las siguientes formas:
-
-1. **Agente Inteligente**: 
-   - El sistema contará con un agente que tendrá conocimiento de las tareas asignadas, permitiendo automatizar acciones y generar recomendaciones proactivas.
-
-2. **Asistente Personalizado**:
-   - Se integrará un ayudante que proporcionará recomendaciones específicas a los usuarios registrados. Esto será visible mediante:
-     - Notificaciones personalizadas para eficientizar el trabajo.
-     - Botones de ayuda para generar propuestas automáticas.
-     - Chatbot para asistir en preguntas frecuentes y guiar al usuario.
-
-Este enfoque permitirá mejorar la eficiencia del sistema y la interacción con los usuarios, adaptándose a sus necesidades en tiempo real.
-
----
-
 Para más detalles, ponte en contacto con el equipo.
 
 
