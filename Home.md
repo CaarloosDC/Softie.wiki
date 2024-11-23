@@ -6,8 +6,6 @@ Neosync es una plataforma de gestion de preventa de proyectos de software que ut
 1. [Documentos Entregados](#documentos-entregados)
 2. [Planeación](#planeación)
 3. [Diagrama de Componentes](#diagrama-de-componentes)
-4. [Prueba Técnica de AI](#prueba-técnica-de-ai)
-5. [Aplicación de AI en la Solución](#aplicación-de-ai-en-la-solución)
 
 ---
 
@@ -17,6 +15,8 @@ En este bloque hemos entregado los siguientes documentos. Puedes acceder a ellos
 
 - [Plan de Proyecto](https://docs.google.com/document/d/1P0X5hc2Y5LTHBW99r5GE0Actw_C1DuLXs6NGmRDxDcM/edit?usp=sharing)
 - [Documento de Requerimientos](https://docs.google.com/document/d/1K-KegpOpBIw_idXq83HhmWMXVDrcLAwU8OVUlaL_J_4/edit?usp=sharing)
+- [Manual de instalación](https://docs.google.com/document/d/1UC9Yet0tuBFgqQFPemzgqg_fsjXTaBZyCAqrMHvxRpY/edit?usp=sharing)
+- [Manual de usuario](https://drive.google.com/file/d/1n9Ychw43489FwdVwIGkBCDhTArJ--snm/view?usp=drive_link)
 
 Estos documentos se encuentran detallados en la Wiki del proyecto para un acceso más fácil y una consulta rápida durante el desarrollo.
 
